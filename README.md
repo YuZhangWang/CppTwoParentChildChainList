@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/58TwoParentChildChainList` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppTwoParentChildChainList`](https://github.com/YuZhangWang/CppTwoParentChildChainList) |
-| 配套博客 | [Two Parent Child Chain List](https://yuzhang.wang/project-cpp-two-parent-child-chain-list/) |
+| 配套博客 | [Two Parent Child Chain List](https://yuzhang.wang/254-cpp-two-parent-child-chain-list/) |
 
 ## 目录结构
 
@@ -136,7 +136,7 @@ public:
 
 ## 相关文章
 
-- 博客文章：[Two Parent Child Chain List](https://yuzhang.wang/project-cpp-two-parent-child-chain-list/)
+- 博客文章：[Two Parent Child Chain List](https://yuzhang.wang/254-cpp-two-parent-child-chain-list/)
 - GitHub 仓库：[CppTwoParentChildChainList](https://github.com/YuZhangWang/CppTwoParentChildChainList)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
